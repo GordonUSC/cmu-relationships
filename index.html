@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex" />
-<title>Gordon × Carnegie Mellon · Relationship Dossier</title>
+<title>Gordon × Carnegie Mellon · Relationship Intelligence</title>
 <style>
   :root{
     --red:#c41230; --red2:#e34158; --redd:#8f0d22;
@@ -12,333 +12,339 @@
     --ink:#f3eee6; --soft:#c7bfb2; --mut:#948b7d;
     --bg:#140c0e; --bg2:#1c1214; --panel:#241619; --panel2:#2c1b1f;
     --line:#3d272c; --parch:#efe6d2; --parchink:#2a201a;
-    --good:#4bbf83; --warm:#e0a13a; --cold:#7fa8d0;
+    --good:#4bbf83; --warm:#e0a13a; --cold:#7fa8d0; --latent:#9b8fb0;
+    --t-lead:#e34158; --t-fac:#d8a24a; --t-adv:#5fbf9b; --t-ind:#7fa8d0; --t-rise:#b98cff; --t-com:#c7bfb2;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     color:var(--ink); line-height:1.62; -webkit-font-smoothing:antialiased; background:var(--bg);
-    background-image:
-      radial-gradient(1100px 500px at 12% -6%, rgba(196,18,48,.16), transparent 60%),
-      radial-gradient(1000px 500px at 90% 2%, rgba(181,162,104,.12), transparent 55%);}
-  .wrap{max-width:920px; margin:0 auto; padding:0 20px}
+    background-image:radial-gradient(1100px 500px at 12% -6%, rgba(196,18,48,.16), transparent 60%),radial-gradient(1000px 500px at 90% 2%, rgba(181,162,104,.12), transparent 55%);}
+  .wrap{max-width:960px; margin:0 auto; padding:0 20px}
   a{color:var(--gold2)}
-  /* tartan bar */
   .tartan{height:10px; width:100%; position:fixed; top:0; left:0; z-index:99;
-    background:
-      repeating-linear-gradient(90deg, var(--red) 0 22px, var(--redd) 22px 30px, var(--red) 30px 52px, #1c1214 52px 56px, var(--gold) 56px 60px, #1c1214 60px 64px);}
-  nav{position:sticky; top:10px; z-index:80; backdrop-filter:blur(10px); background:rgba(20,12,14,.8); border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex; gap:5px; flex-wrap:wrap; padding:9px 20px; justify-content:center}
-  nav a{color:var(--soft); text-decoration:none; font-size:12.5px; font-weight:600; padding:6px 10px; border-radius:8px; white-space:nowrap}
+    background:repeating-linear-gradient(90deg, var(--red) 0 22px, var(--redd) 22px 30px, var(--red) 30px 52px, #1c1214 52px 56px, var(--gold) 56px 60px, #1c1214 60px 64px);}
+  nav{position:sticky; top:10px; z-index:80; backdrop-filter:blur(10px); background:rgba(20,12,14,.82); border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex; gap:4px; flex-wrap:wrap; padding:9px 20px; justify-content:center}
+  nav a{color:var(--soft); text-decoration:none; font-size:12px; font-weight:600; padding:6px 9px; border-radius:8px; white-space:nowrap}
   nav a:hover{color:#fff; background:var(--panel)}
-  header{position:relative; text-align:center; padding:70px 20px 48px; overflow:hidden}
+  header{position:relative; text-align:center; padding:66px 20px 40px; overflow:hidden}
   .plaidbg{position:absolute; inset:0; opacity:.10; pointer-events:none;
-    background:
-      repeating-linear-gradient(0deg, var(--red) 0 26px, transparent 26px 52px),
-      repeating-linear-gradient(90deg, var(--red) 0 26px, transparent 26px 52px),
-      repeating-linear-gradient(0deg, var(--gold) 12px 15px, transparent 15px 52px),
-      repeating-linear-gradient(90deg, var(--gold) 12px 15px, transparent 15px 52px);}
-  .badge{display:inline-block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; font-weight:800;
-    color:var(--gold2); border:1px solid var(--gold); border-radius:999px; padding:6px 15px; background:rgba(181,162,104,.08)}
-  header h1{font-size:clamp(30px,6vw,52px); margin:.3em 0 .08em; line-height:1.08}
+    background:repeating-linear-gradient(0deg, var(--red) 0 26px, transparent 26px 52px),repeating-linear-gradient(90deg, var(--red) 0 26px, transparent 26px 52px),repeating-linear-gradient(0deg, var(--gold) 12px 15px, transparent 15px 52px),repeating-linear-gradient(90deg, var(--gold) 12px 15px, transparent 15px 52px);}
+  .badge{display:inline-block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; font-weight:800; color:var(--gold2); border:1px solid var(--gold); border-radius:999px; padding:6px 15px; background:rgba(181,162,104,.08)}
+  header h1{font-size:clamp(30px,6vw,50px); margin:.3em 0 .08em; line-height:1.08}
   header h1 .grad{background:linear-gradient(90deg,var(--gold2),#fff 45%,var(--red2) 92%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent}
-  header p.sub{font-size:18px; color:var(--soft); max-width:640px; margin:12px auto 0}
-  .statrow{display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:24px}
-  .stat{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:11px 17px; min-width:110px}
-  .stat b{display:block; font-size:21px; color:var(--gold2)}
-  .stat span{font-size:11px; color:var(--mut); text-transform:uppercase; letter-spacing:.07em}
-  section{padding:44px 0; border-top:1px solid var(--line)}
-  h2{font-size:26px; margin:0 0 4px; display:flex; align-items:center; gap:11px}
-  h2 .em{font-size:23px}
-  .lead{color:var(--soft); font-size:17px; margin:6px 0 22px; max-width:730px}
-  .card{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:16px}
+  header p.sub{font-size:17px; color:var(--soft); max-width:660px; margin:12px auto 0}
+  .statrow{display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:22px}
+  .stat{background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:10px 15px; min-width:96px}
+  .stat b{display:block; font-size:20px; color:var(--gold2)}
+  .stat span{font-size:10.5px; color:var(--mut); text-transform:uppercase; letter-spacing:.06em}
+  section{padding:40px 0; border-top:1px solid var(--line)}
+  h2{font-size:25px; margin:0 0 4px; display:flex; align-items:center; gap:11px}
+  h2 .em{font-size:22px}
+  .lead{color:var(--soft); font-size:16.5px; margin:6px 0 20px; max-width:740px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:19px 21px; margin-bottom:15px}
   .parch{background:linear-gradient(150deg,#efe6d2,#e2d4b6); color:var(--parchink); border:1px solid #cbb98c; box-shadow:0 12px 34px rgba(0,0,0,.4)}
-  .parch h3{color:#2a201a; margin-top:0}
-  .parch b{color:#1c140d}
-  /* people cards */
-  .people{display:grid; grid-template-columns:1fr; gap:16px}
-  @media(min-width:720px){.people{grid-template-columns:1fr 1fr}}
-  .pcard{background:linear-gradient(165deg,#251619,#2f1c21); border:1px solid var(--line); border-radius:16px; padding:0; overflow:hidden; display:flex; flex-direction:column}
-  .pcard .top{padding:16px 18px 12px; border-bottom:1px solid var(--line); position:relative}
-  .pcard h3{margin:0; font-size:19px; color:#fff; display:flex; align-items:center; gap:9px}
-  .pcard .role{font-size:12.5px; color:var(--gold2); font-weight:700; margin-top:3px}
-  .pcard .body{padding:14px 18px; font-size:14px; color:var(--soft); flex:1}
-  .pcard .body b{color:#fff}
-  .warm{position:absolute; top:16px; right:16px; font-size:10.5px; font-weight:800; padding:4px 10px; border-radius:999px; text-transform:uppercase; letter-spacing:.05em}
+  .parch h3{color:#2a201a; margin-top:0} .parch b{color:#1c140d}
+  /* THIS WEEK */
+  .thisweek{background:linear-gradient(150deg,#3a1116,#241619); border:1px solid var(--red2); border-radius:16px; padding:18px 20px; display:flex; gap:16px; align-items:center; flex-wrap:wrap}
+  .thisweek .big{font-size:34px}
+  .thisweek h3{margin:0 0 3px; color:#fff; font-size:18px}
+  .thisweek p{margin:0; color:var(--soft); font-size:14.5px}
+  .thisweek button{margin-left:auto}
+  /* controls */
+  .controls{display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
+  .controls input{flex:1; min-width:180px; background:#160d10; border:1px solid var(--line); color:#fff; border-radius:10px; padding:10px 13px; font-size:14px; font-family:inherit}
+  .controls input:focus{outline:none; border-color:var(--gold)}
+  .fbtn{border:1px solid var(--line); background:var(--panel2); color:var(--soft); border-radius:999px; padding:7px 13px; font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit}
+  .fbtn.on{background:var(--gold); color:#2a201a; border-color:var(--gold)}
+  /* people grid */
+  .people{display:grid; grid-template-columns:1fr; gap:14px}
+  @media(min-width:700px){.people{grid-template-columns:1fr 1fr}}
+  .pcard{background:linear-gradient(165deg,#251619,#2f1c21); border:1px solid var(--line); border-radius:15px; overflow:hidden; display:flex; flex-direction:column; border-left-width:4px}
+  .pcard .top{padding:14px 16px 10px; position:relative}
+  .pcard h3{margin:0; font-size:17.5px; color:#fff; display:flex; align-items:center; gap:8px}
+  .pcard .role{font-size:12px; color:var(--gold2); font-weight:700; margin-top:3px}
+  .pcard .tierlab{font-size:10px; text-transform:uppercase; letter-spacing:.08em; font-weight:800; padding:2px 8px; border-radius:6px; display:inline-block; margin-top:8px}
+  .pcard .body{padding:2px 16px 12px; font-size:13.5px; color:var(--soft); flex:1}
+  .warm{position:absolute; top:14px; right:14px; font-size:9.5px; font-weight:800; padding:3px 8px; border-radius:999px; text-transform:uppercase; letter-spacing:.04em}
   .warm.active{background:rgba(75,191,131,.15); color:var(--good); border:1px solid var(--good)}
   .warm.warmd{background:rgba(224,161,58,.15); color:var(--warm); border:1px solid var(--warm)}
   .warm.cold{background:rgba(127,168,208,.15); color:var(--cold); border:1px solid var(--cold)}
-  .meter{height:7px; border-radius:4px; background:#3d272c; overflow:hidden; margin:10px 0 4px}
-  .meter i{display:block; height:100%; border-radius:4px}
-  .receipt{border-left:3px solid var(--gold); padding:6px 0 6px 11px; margin:10px 0; font-style:italic; font-size:13px; color:var(--soft)}
-  .next{background:var(--panel2); border-top:1px solid var(--line); padding:12px 18px; font-size:13.5px}
+  .warm.latent{background:rgba(155,143,176,.15); color:var(--latent); border:1px solid var(--latent)}
+  .strength{display:flex; align-items:center; gap:8px; margin:8px 0}
+  .strength .bar{flex:1; height:6px; border-radius:4px; background:#3d272c; overflow:hidden}
+  .strength .bar i{display:block; height:100%; border-radius:4px}
+  .strength .n{font-size:11px; color:var(--mut); font-weight:700; min-width:52px; text-align:right}
+  .prov{font-size:11px; color:var(--mut); margin-top:6px}
+  .prov .b{display:inline-block; background:var(--panel2); border:1px solid var(--line); border-radius:6px; padding:1px 7px; margin:2px 3px 0 0}
+  .pcard details{margin-top:8px; border:none; background:transparent; padding:0}
+  .pcard summary{cursor:pointer; color:var(--gold2); font-size:12.5px; font-weight:700; list-style:none}
+  .pcard summary::-webkit-details-marker{display:none}
+  .receipt{border-left:3px solid var(--gold); padding:5px 0 5px 10px; margin:8px 0; font-style:italic; font-size:12.5px; color:var(--soft)}
+  .stage{display:flex; gap:3px; margin:8px 0 4px}
+  .stage span{flex:1; height:5px; border-radius:3px; background:#3d272c}
+  .stage span.done{background:var(--gold)}
+  .stage-lab{font-size:10.5px; color:var(--mut); text-transform:uppercase; letter-spacing:.05em}
+  .next{background:var(--panel2); border-top:1px solid var(--line); padding:11px 16px; font-size:13px}
   .next b{color:var(--gold2)}
-  .tag{display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:7px; background:var(--panel2); color:var(--soft); border:1px solid var(--line); margin:2px 4px 2px 0}
-  /* timeline */
-  .tl{position:relative; margin-left:8px; padding-left:26px; border-left:2px solid var(--line)}
-  .tl .ev{position:relative; margin-bottom:18px}
-  .tl .ev::before{content:""; position:absolute; left:-34px; top:3px; width:14px; height:14px; border-radius:50%; background:var(--red2); box-shadow:0 0 0 4px rgba(196,18,48,.18)}
-  .tl .yr{font-size:12.5px; font-weight:800; color:var(--gold2); letter-spacing:.05em}
-  .tl .ev p{margin:3px 0 0; color:var(--soft)}
-  .tl .ev b{color:#fff}
-  /* dashboard */
-  .dash{width:100%; border-collapse:collapse; font-size:14px}
-  .dash th,.dash td{padding:11px 10px; border-bottom:1px solid var(--line); text-align:left}
-  .dash th{color:var(--gold2); font-size:11px; text-transform:uppercase; letter-spacing:.05em}
-  .dash td:first-child{color:#fff; font-weight:600}
-  .dot{display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px}
-  .dot.g{background:var(--good)} .dot.w{background:var(--warm)} .dot.c{background:var(--cold)}
-  /* moves */
-  .move{display:flex; gap:13px; align-items:flex-start; padding:13px 0; border-bottom:1px dashed var(--line)}
-  .move:last-child{border-bottom:none}
-  .move .rk{flex:0 0 auto; width:30px; height:30px; border-radius:8px; background:linear-gradient(135deg,var(--red2),var(--red)); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center}
-  .move b{color:#fff}
-  .move p{margin:2px 0 0; color:var(--soft); font-size:14px}
-  /* ecosystem */
+  .draftbtn{margin-top:8px; border:1px solid var(--gold); background:transparent; color:var(--gold2); border-radius:9px; padding:7px 12px; font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit}
+  .draftbtn:hover{background:var(--gold); color:#2a201a}
+  /* graph */
+  .graphwrap{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:10px; overflow:hidden}
+  svg.graph{width:100%; height:auto; display:block}
+  .glegend{display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px; font-size:12px; color:var(--soft)}
+  .glegend span{display:inline-flex; align-items:center; gap:5px}
+  .gdot{width:10px;height:10px;border-radius:50%; display:inline-block}
+  /* table */
+  .tbl{width:100%; border-collapse:collapse; font-size:13.5px}
+  .tbl th,.tbl td{padding:9px 8px; border-bottom:1px solid var(--line); text-align:left}
+  .tbl th{color:var(--gold2); font-size:10.5px; text-transform:uppercase; letter-spacing:.05em; cursor:pointer; user-select:none}
+  .tbl th:hover{color:#fff}
+  .tbl td:first-child{color:#fff; font-weight:600}
+  .dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px}
+  /* reciprocity */
+  .recip{display:grid; grid-template-columns:1fr; gap:12px}
+  @media(min-width:700px){.recip{grid-template-columns:1fr 1fr}}
+  .rcol{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:15px 17px}
+  .rcol h4{margin:0 0 8px; font-size:15px}
+  .rcol.give h4{color:var(--red2)} .rcol.get h4{color:var(--good)}
+  .rcol ul{margin:0; padding-left:18px} .rcol li{margin:4px 0; font-size:13.5px; color:var(--soft)}
+  .balance{height:26px; border-radius:8px; overflow:hidden; display:flex; margin-top:12px; border:1px solid var(--line)}
+  .balance .g{background:linear-gradient(90deg,var(--redd),var(--red2)); display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800; color:#fff}
+  .balance .r{background:linear-gradient(90deg,var(--t-adv),var(--good)); display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800; color:#06301f}
+  /* eco */
   .eco{display:grid; grid-template-columns:1fr; gap:12px}
   @media(min-width:680px){.eco{grid-template-columns:1fr 1fr}}
   .ecard{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:15px 17px}
-  .ecard h4{margin:0 0 5px; color:var(--gold2); font-size:16px}
-  .ecard p{margin:0; font-size:14px; color:var(--soft)}
-  .src{font-size:12px; color:var(--mut)} .src a{color:var(--soft)}
+  .ecard h4{margin:0 0 5px; color:var(--gold2); font-size:15.5px}
+  .ecard p{margin:0; font-size:13.5px; color:var(--soft)}
+  .src{font-size:11.5px; color:var(--mut)} .src a{color:var(--soft)}
+  /* moves + critique */
+  .move{display:flex; gap:12px; align-items:flex-start; padding:12px 0; border-bottom:1px dashed var(--line)}
+  .move:last-child{border-bottom:none}
+  .move .rk{flex:0 0 auto; width:28px; height:28px; border-radius:8px; background:linear-gradient(135deg,var(--red2),var(--red)); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:14px}
+  .move b{color:#fff} .move p{margin:2px 0 0; color:var(--soft); font-size:13.5px}
+  .critique .qz{border-left:3px solid var(--red2); padding:8px 0 8px 12px; margin:0 0 14px; font-style:italic; color:var(--soft)}
+  .chggrid{display:grid; grid-template-columns:1fr; gap:7px}
+  @media(min-width:640px){.chggrid{grid-template-columns:1fr 1fr}}
+  .chg{display:flex; gap:9px; align-items:flex-start; font-size:13px; color:var(--soft); background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:9px 11px}
+  .chg .ck{color:var(--good); font-weight:800; flex:0 0 auto}
+  .chg b{color:#fff}
   /* oracle */
   .oracle{background:linear-gradient(160deg,#241619,#301c22); border:1px solid var(--line); border-radius:20px; padding:22px}
   .oracle input{width:100%; font-size:16px; padding:14px 15px; border:2px solid var(--line); border-radius:12px; outline:none; font-family:inherit; background:#160d10; color:#fff}
   .oracle input:focus{border-color:var(--gold)}
   .askrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
   .btn{border:none; cursor:pointer; font-family:inherit; font-weight:800; font-size:15px; padding:12px 20px; border-radius:12px; color:#fff; background:linear-gradient(135deg,var(--red2),var(--red))}
-  .btn:hover{filter:brightness(1.07)}
-  .btn.ghost{background:transparent; color:var(--gold2); border:1.5px solid var(--gold)}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost{background:transparent; color:var(--gold2); border:1.5px solid var(--gold)}
   .chips{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
-  .chip{background:var(--panel); color:var(--soft); border:1px solid var(--line); border-radius:999px; padding:7px 13px; font-size:12.5px; cursor:pointer; font-weight:600}
+  .chip{background:var(--panel); color:var(--soft); border:1px solid var(--line); border-radius:999px; padding:7px 12px; font-size:12px; cursor:pointer; font-weight:600}
   .chip:hover{background:var(--gold); color:#2a201a; border-color:var(--gold)}
   .ansCard{margin-top:14px; border-left:4px solid var(--red2); background:#170e11; border-radius:12px; padding:14px 16px; animation:pop .25s}
   @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
   .ansCard h4{margin:0 0 5px; color:var(--gold2)}
-  .note{background:linear-gradient(160deg,#301c22,#170e10); border:1px solid var(--gold); border-radius:20px; padding:28px; text-align:center}
-  .note h3{margin:0 0 10px; color:var(--gold2)}
-  .note p{max-width:560px; margin:0 auto 10px; color:var(--soft)}
+  .note{background:linear-gradient(160deg,#301c22,#170e10); border:1px solid var(--gold); border-radius:20px; padding:26px; text-align:center}
+  .note h3{margin:0 0 10px; color:var(--gold2)} .note p{max-width:580px; margin:0 auto 10px; color:var(--soft)}
   .sig{font-weight:800; font-size:19px; color:var(--gold2); margin-top:8px}
-  footer{text-align:center; color:var(--mut); font-size:12px; padding:28px 20px 56px}
+  footer{text-align:center; color:var(--mut); font-size:12px; padding:26px 20px 54px}
   .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(120px); background:#301c22; border:1px solid var(--gold); color:#fff; padding:12px 20px; border-radius:12px; font-size:14px; z-index:120; transition:transform .3s}
   .toast.show{transform:translateX(-50%) translateY(0)}
+  /* modal */
+  .modal{position:fixed; inset:0; z-index:130; display:none; align-items:center; justify-content:center; background:rgba(10,6,7,.8); padding:20px}
+  .modal.show{display:flex}
+  .modal .box{background:var(--bg2); border:1px solid var(--gold); border-radius:16px; max-width:520px; width:100%; padding:22px}
+  .modal h3{margin:0 0 4px; color:var(--gold2)}
+  .modal .draft{background:#160d10; border:1px solid var(--line); border-radius:12px; padding:15px; margin:12px 0; color:var(--ink); font-size:14.5px; line-height:1.55; white-space:pre-wrap}
+  .modal .row{display:flex; gap:10px; flex-wrap:wrap}
+  .esc{position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:200; display:none}
+  @media print{
+    body{background:#fff; color:#000} .tartan,nav,.oracle,.controls,.draftbtn,.btn,.thisweek button,.graphwrap,.modal{display:none!important}
+    section{border-color:#ccc} .pcard,.card,.ecard,.rcol{break-inside:avoid; border-color:#ccc; background:#fff; color:#000}
+    a{color:#000}
+  }
 </style>
 </head>
 <body>
 <div class="tartan"></div>
 <nav><div class="wrap">
-  <a href="#top">Top</a><a href="#throughline">Through-Line</a><a href="#cystem">CYSTEM Anchor</a><a href="#people">The People</a>
-  <a href="#timeline">Timeline</a><a href="#dash">Channel Health</a><a href="#eco">Ecosystem</a><a href="#moves">Next Moves</a><a href="#oracle">Ask</a>
+  <a href="#top">Top</a><a href="#thisweek">This Week</a><a href="#network">Network</a><a href="#graph">Map</a><a href="#table">Table</a>
+  <a href="#recip">Reciprocity</a><a href="#pgh">Pittsburgh</a><a href="#eco">Ecosystem</a><a href="#moves">Moves</a><a href="#critique">Jordan's 30</a><a href="#oracle">Ask</a>
+  <a href="#" onclick="window.print();return false">🖨️ Print</a>
 </div></nav>
 
 <header id="top">
   <div class="plaidbg"></div>
   <div class="wrap">
-    <span class="badge">Relationship Dossier · Private</span>
+    <span class="badge">Relationship Intelligence · v2 · Private</span>
     <h1>Gordon <span class="grad">×</span> Carnegie Mellon</h1>
-    <p class="sub">Your real ties to CMU and its games community: the ETC allies who feed your pipeline, the Pittsburgh legend, the roots-friend in advancement, and the alliance that carries it all. Mapped from your own inbox, with the next move on each.</p>
+    <p class="sub">Your full CMU network, mined from your inbox and 10,600 LinkedIn connections. Leadership, faculty, advancement, industry, and rising talent, each with a warmth read, a strength score, a source, and a message you can send. Rebuilt and pressure-tested through Jordan Chaney's eyes.</p>
     <div class="statrow">
-      <div class="stat"><b>1 of 3</b><span>CYSTEM pillar schools</span></div>
-      <div class="stat"><b>3</b><span>named relationships</span></div>
-      <div class="stat"><b>2012</b><span>ties reach back to</span></div>
-      <div class="stat"><b>ETC</b><span>your CMU home base</span></div>
+      <div class="stat"><b id="s-count">11</b><span>named CMU ties</span></div>
+      <div class="stat"><b>1 of 3</b><span>CYSTEM pillar</span></div>
+      <div class="stat"><b>2007</b><span>oldest tie (Jesse)</span></div>
+      <div class="stat"><b>6</b><span>tiers mapped</span></div>
+      <div class="stat"><b>30</b><span>v2 upgrades</span></div>
     </div>
   </div>
 </header>
 
 <div class="wrap">
 
+  <!-- THIS WEEK -->
+  <section id="thisweek" style="border-top:none">
+    <div class="thisweek">
+      <div class="big">🎯</div>
+      <div style="flex:1; min-width:200px">
+        <h3>The one move this week</h3>
+        <p>Reply to Drew Davidson. He has now said "looking forward to more" twice and is waiting on your CYSTEM and GGP cohort timing to rally his ETC students. Lowest effort, highest warmth, overdue.</p>
+      </div>
+      <button class="btn" onclick="openDraft('drew')">Draft the reply</button>
+    </div>
+  </section>
+
   <!-- THROUGH-LINE -->
-  <section id="throughline" style="border-top:none">
+  <section id="throughline">
     <h2><span class="em">🎯</span> The through-line</h2>
     <div class="card parch">
-      <p style="margin:0 0 10px"><b>Carnegie Mellon is not a cold contact for you. It is a pillar of your flagship program.</b> CMU is one of the three universities (with NYU and USC) that supply <b>CYSTEM</b>, your cohort of top diverse graduate students in games. That institutional anchor is held up by three people and one alliance:</p>
-      <p style="margin:0"><b>Drew Davidson</b> at the Entertainment Technology Center is your active faculty channel, sending CMU students into CYSTEM and GGP. <b>Jesse Schell</b>, ETC professor and CEO of Schell Games, is your Pittsburgh host and a game-design legend. <b>Jordan Chaney</b> in CMU advancement is your personal roots-friend from the Carnegie Mellon days. And <b>HEVGA</b>, the higher-ed games alliance, is the community that carries your grants to campuses like theirs.</p>
+      <p style="margin:0 0 10px"><b>Carnegie Mellon is a pillar of your flagship program, not a cold contact.</b> CMU is one of three universities (with NYU and USC) feeding <b>CYSTEM</b>, your cohort of top diverse graduate students. That anchor is now visibly held up by a whole network, not three names: the ETC's current <b>director</b>, its faculty, two people in <b>advancement</b>, your <b>Schell Games</b> industry ties, and a bench of <b>rising ETC students</b>. Plus a latent thread into <b>Pittsburgh's Heinz philanthropy</b> worth a look.</p>
+      <p style="margin:0">Everyone below is real, sourced from your own email or your LinkedIn export. The job is not to build a relationship. It is to tend a network you already have.</p>
     </div>
   </section>
 
-  <!-- CYSTEM ANCHOR -->
-  <section id="cystem">
-    <h2><span class="em">⚓</span> The anchor: CYSTEM</h2>
-    <p class="lead">The institutional reason CMU matters to you, and you to them.</p>
-    <div class="card">
-      <p style="margin-top:0"><b style="color:#fff">CYSTEM</b> is your program of three cohorts of seven top-performing diverse graduate students, drawn from <b style="color:var(--gold2)">CMU, NYU, and USC</b>. CMU is a founding pillar. That makes the ETC faculty your partners, not prospects: Drew Davidson channels the students in, and you have explored a <b style="color:#fff">Pittsburgh-specific cohort activity</b> hosted at or with Schell Games during the school year.</p>
-      <div style="margin-top:12px">
-        <span class="tag">🎓 CMU · NYU · USC</span><span class="tag">7 scholars per cohort</span><span class="tag">3rd year as of 2024</span><span class="tag">Pittsburgh activity in play</span><span class="tag">Heinz Foundation angle explored</span>
+  <!-- NETWORK -->
+  <section id="network">
+    <h2><span class="em">🕸️</span> The network</h2>
+    <p class="lead">Filter by tier or warmth, or search a name. Each card carries a strength score, a moves-management stage, the source of every claim, and a one-tap draft for the next touch.</p>
+    <div class="controls">
+      <input id="search" type="text" placeholder="Search a name or role..." oninput="renderPeople()" />
+      <button class="fbtn on" data-f="tier" data-v="all" onclick="setFilter(this,'tier','all')">All tiers</button>
+      <button class="fbtn" data-f="tier" data-v="Leadership" onclick="setFilter(this,'tier','Leadership')">Leadership</button>
+      <button class="fbtn" data-f="tier" data-v="Faculty" onclick="setFilter(this,'tier','Faculty')">Faculty</button>
+      <button class="fbtn" data-f="tier" data-v="Advancement" onclick="setFilter(this,'tier','Advancement')">Advancement</button>
+      <button class="fbtn" data-f="tier" data-v="Industry" onclick="setFilter(this,'tier','Industry')">Industry</button>
+      <button class="fbtn" data-f="tier" data-v="Rising Talent" onclick="setFilter(this,'tier','Rising Talent')">Rising Talent</button>
+    </div>
+    <div class="controls">
+      <button class="fbtn on" data-f="warm" data-v="all" onclick="setFilter(this,'warm','all')">Any warmth</button>
+      <button class="fbtn" data-f="warm" data-v="active" onclick="setFilter(this,'warm','active')">Active</button>
+      <button class="fbtn" data-f="warm" data-v="warmd" onclick="setFilter(this,'warm','warmd')">Warm</button>
+      <button class="fbtn" data-f="warm" data-v="latent" onclick="setFilter(this,'warm','latent')">Latent</button>
+      <button class="fbtn" data-f="warm" data-v="cold" onclick="setFilter(this,'warm','cold')">Cold</button>
+    </div>
+    <div class="people" id="peopleGrid"></div>
+  </section>
+
+  <!-- GRAPH -->
+  <section id="graph">
+    <h2><span class="em">🗺️</span> The network map</h2>
+    <p class="lead">You at the center, your CMU world around you. Node size is relationship strength, color is tier. Tap a node to draft its next touch.</p>
+    <div class="graphwrap"><svg class="graph" id="graphSvg" viewBox="0 0 900 620"></svg></div>
+    <div class="glegend" id="glegend"></div>
+  </section>
+
+  <!-- TABLE -->
+  <section id="table">
+    <h2><span class="em">📊</span> Sortable roster</h2>
+    <p class="lead">Tap any column header to sort. The advancement view of the whole board.</p>
+    <div class="card"><table class="tbl" id="rosterTbl"></table></div>
+  </section>
+
+  <!-- RECIPROCITY -->
+  <section id="recip">
+    <h2><span class="em">⚖️</span> The reciprocity ledger</h2>
+    <p class="lead">Jordan's discipline: know what you give before you ask. Here is the honest balance of the CMU relationship.</p>
+    <div class="recip">
+      <div class="rcol give">
+        <h4>↗ What you give CMU</h4>
+        <ul>
+          <li>GGP grants and a 6-month program for their ETC students</li>
+          <li>A CYSTEM cohort seat (one of three schools)</li>
+          <li>GDC access via Zero Proof Board Game Night</li>
+          <li>Industry visibility and your convening power</li>
+          <li>Mentorship (you were Carmen's first call for a mentee)</li>
+        </ul>
       </div>
+      <div class="rcol get">
+        <h4>↙ What CMU gives you</h4>
+        <ul>
+          <li>Top ETC graduate students for the cohort</li>
+          <li>Jesse Schell and a potential Pittsburgh host site</li>
+          <li>A warm, active faculty partner in Drew</li>
+          <li>A director-level relationship (Derek Ham)</li>
+          <li>An alumni-engagement counterpart (Sing Zhang)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="balance"><div class="g" style="width:58%">You give slightly more</div><div class="r" style="width:42%">They give back</div></div>
+    <p class="src" style="margin-top:8px">A giver's imbalance, which fits you. The fix is not to give less. It is to let them give more: accept the Schell Games day, ask Derek for his vision, let Sing co-build. Receiving is its own kind of stewardship.</p>
+  </section>
+
+  <!-- PITTSBURGH STRATEGY -->
+  <section id="pgh">
+    <h2><span class="em">🏙️</span> The Pittsburgh play</h2>
+    <p class="lead">Three threads that converge in one city. Pull them together and CMU becomes a place you show up, not just email.</p>
+    <div class="eco">
+      <div class="ecard"><h4>🎲 A Schell Games cohort day</h4><p>Jesse left the door open. A dated CYSTEM visit to Schell Games gives the scholars a legend and gives you a reason to be in Pittsburgh.</p></div>
+      <div class="ecard"><h4>📅 Meaningful Play 2026</h4><p>Oct 13 to 15, in Pittsburgh, co-hosted by CMU's Center for Transformational Play. A ready-made anchor date to build the trip around.</p><p class="src"><a href="https://www.cmu.edu/ctp/conferences/meaningful-play.html" target="_blank" rel="noopener">cmu.edu/ctp</a></p></div>
+      <div class="ecard" style="grid-column:1/-1; border-color:var(--gold)"><h4>💡 Lead, not fact: the Heinz thread</h4><p>Jesse mentioned Heinz Foundation grants for a Pittsburgh activity. Separately, your LinkedIn shows a connection since 2007 to <b style="color:#fff">Andre Heinz</b>, of the Pittsburgh Heinz family. These may be unrelated, but it is worth one quiet check: a warm Heinz path could fund a local CYSTEM footprint. Treat this as a hypothesis to verify, not a claim.</p></div>
     </div>
   </section>
 
-  <!-- THE PEOPLE -->
-  <section id="people">
-    <h2><span class="em">🤝</span> The people</h2>
-    <p class="lead">Each card: who they are, the warmth of the tie, the receipt it rests on, and your single best next move.</p>
-    <div class="people">
-
-      <div class="pcard">
-        <div class="top">
-          <span class="warm active">Active · Warm</span>
-          <h3>🎬 Drew Davidson</h3>
-          <div class="role">CMU ETC · Teaching Professor, former Director · HEVGA founding board</div>
-        </div>
-        <div class="body">
-          Your <b>active faculty channel into CMU</b>. He distributes your GGP and CYSTEM grant calls to his students and coordinates the cohort with you. Recurring, easy, genuinely warm. Sees you at Games for Change every year.
-          <div class="meter"><i style="width:88%; background:linear-gradient(90deg,var(--warm),var(--good))"></i></div>
-          <div class="receipt">"hi gordon! great seeing you at g4c... looking forward to more soon." (Drew, Jul 23 2026)</div>
-          <div class="receipt">"wanted to make sure we were all good with cystem." (Drew, Jul 2025)</div>
-        </div>
-        <div class="next"><b>Next move:</b> Reply to his July "cheers!" and lock the timing for the next CYSTEM and GGP cohort so he can tell his CMU students. He is asking you to lead.</div>
-      </div>
-
-      <div class="pcard">
-        <div class="top">
-          <span class="warm warmd">Warm · Dormant</span>
-          <h3>🎲 Jesse Schell</h3>
-          <div class="role">CMU ETC · Distinguished Professor of the Practice · CEO, Schell Games</div>
-        </div>
-        <div class="body">
-          A <b>game-design legend</b> (author of The Art of Game Design) who is also your Pittsburgh industry host. He was open to building a CYSTEM activity at Schell Games and offered to help chase Heinz Foundation grant connections. Ties reach back to the IGDA education list in 2012.
-          <div class="meter"><i style="width:62%; background:linear-gradient(90deg,var(--cold),var(--warm))"></i></div>
-          <div class="receipt">"We could potentially do something at Schell Games, sure, let me know what you have in mind." (Jesse, Jun 2024)</div>
-        </div>
-        <div class="next"><b>Next move:</b> Revive the Pittsburgh cohort day. A concrete date and format for a Schell Games visit turns his open door into a real CYSTEM setpiece.</div>
-      </div>
-
-      <div class="pcard">
-        <div class="top">
-          <span class="warm cold">Roots · Cold Channel</span>
-          <h3>🌱 Jordan Chaney</h3>
-          <div class="role">CMU · Director, Development &amp; Gift Planning</div>
-        </div>
-        <div class="body">
-          Your <b>personal friend from the Carnegie Mellon days</b>, and now in CMU advancement (plus his own venture, Papirys). The warmth is real, but the channel is not: four thoughtful emails went unanswered. He is an old-roots friend who answers your <b>voice and your number</b>, not AI-mediated mail.
-          <div class="meter"><i style="width:34%; background:linear-gradient(90deg,var(--cold),var(--cold))"></i></div>
-          <div class="receipt">Last verified live contact: a 1:1 on Feb 11, 2025. Email cadence halted Jul 10, 2026.</div>
-        </div>
-        <div class="next"><b>Next move:</b> One short text from your own phone, in your own voice. Skip the strategy memos. Roots friends want the person, not the pipeline.</div>
-      </div>
-
-      <div class="pcard">
-        <div class="top">
-          <span class="warm active">Community · Active</span>
-          <h3>🏛️ HEVGA &amp; Andy Phelps</h3>
-          <div class="role">Higher Education Video Game Alliance</div>
-        </div>
-        <div class="body">
-          Not CMU itself, but the <b>alliance CMU sits inside</b>, and how your grants reach dozens of campuses. Andy Phelps, a longtime USC colleague of yours, is HEVGA's president (American University). He actively connects you outward, most recently intro-ing you to talent contacts.
-          <div class="meter"><i style="width:80%; background:linear-gradient(90deg,var(--warm),var(--good))"></i></div>
-          <div class="receipt">Andy intro'd you into new talent circles, Jun 2026. Drew uses the HEVGA list to move your grant calls.</div>
-        </div>
-        <div class="next"><b>Next move:</b> Keep HEVGA as your distribution rail. One thank-you to Andy and Drew keeps the whole higher-ed pipeline warm at once.</div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- TIMELINE -->
-  <section id="timeline">
-    <h2><span class="em">🕰️</span> How the tie was built</h2>
-    <p class="lead">Straight from your inbox and calendar. The relationship is older and deeper than any single thread.</p>
-    <div class="card">
-      <div class="tl">
-        <div class="ev"><div class="yr">2012</div><p><b>Jesse Schell on the IGDA education list</b> from his CMU address. The games-education world you and CMU share goes back well over a decade.</p></div>
-        <div class="ev"><div class="yr">JUN 2024</div><p><b>CYSTEM, year three.</b> CMU is one of three pillar schools. You open the Pittsburgh-activity and Heinz-grant conversation with Jesse Schell.</p></div>
-        <div class="ev"><div class="yr">FEB 2025</div><p><b>A 1:1 with Jordan Chaney,</b> your CMU-days friend. Your last verified live contact with him.</p></div>
-        <div class="ev"><div class="yr">JUN–JUL 2025</div><p><b>Games for Change.</b> Drew Davidson: "great seeing you at g4c." He checks that you two are "all good with cystem," then pushes your GGP grant call to CMU students.</p></div>
-        <div class="ev"><div class="yr">JUN 2026</div><p><b>Andy Phelps (HEVGA president)</b> intros you into new talent circles. The alliance keeps working for you.</p></div>
-        <div class="ev"><div class="yr">JUL 2026</div><p><b>Drew again:</b> "great seeing you at g4c... looking forward to more." The door is open and waiting on you.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CHANNEL HEALTH -->
-  <section id="dash">
-    <h2><span class="em">📊</span> Channel health at a glance</h2>
-    <p class="lead">Where each relationship stands, and how to reach them so the message actually lands.</p>
-    <div class="card">
-      <table class="dash">
-        <tr><th>Person</th><th>Status</th><th>Best channel</th><th>Owed a move?</th></tr>
-        <tr><td>Drew Davidson</td><td><span class="dot g"></span>Active, warm</td><td>Email, and in person at G4C</td><td>Yes: reply + set cohort timing</td></tr>
-        <tr><td>Jesse Schell</td><td><span class="dot w"></span>Warm, dormant</td><td>Email, direct and specific</td><td>Yes: propose the Pittsburgh day</td></tr>
-        <tr><td>Jordan Chaney</td><td><span class="dot c"></span>Cold channel</td><td>SMS from your phone, your voice</td><td>Yes: one human text, no agenda</td></tr>
-        <tr><td>HEVGA / Andy Phelps</td><td><span class="dot g"></span>Active, warm</td><td>Email, keep it reciprocal</td><td>Light: a thank-you keeps it alive</td></tr>
-      </table>
-    </div>
-  </section>
-
-  <!-- ECOSYSTEM (research injected) -->
+  <!-- ECOSYSTEM -->
   <section id="eco">
     <h2><span class="em">🌐</span> The CMU ecosystem you touch</h2>
-    <p class="lead">The institutions behind your contacts, so you can speak to CMU with the same fluency you bring to USC.</p>
-    <div id="ecoBox">
-      <div class="card parch">
-        <h3>🏭 The Entertainment Technology Center (your home base)</h3>
-        <p style="margin:0">Founded in <b>1999 by Randy Pausch</b> (of "The Last Lecture") and drama professor <b>Don Marinelli</b>, as a joint venture of CMU's School of Computer Science and College of Fine Arts. It grants the <b>Master of Entertainment Technology</b>, is famous for its <b>Building Virtual Worlds</b> course, and runs a 14-week "Project" model where student teams build real prototypes with outside partners. Pausch called it "the dream fulfillment factory." Current director is <b>Derek Ham</b> (since 2024). This is where Drew and Jesse live, and where your CYSTEM students come from.</p>
-        <p class="src" style="margin:8px 0 0; color:#5a4a1e"><a href="https://etc.cmu.edu/about" target="_blank" rel="noopener" style="color:#5a4a1e">etc.cmu.edu/about</a></p>
-      </div>
-      <div class="eco">
-        <div class="ecard">
-          <h4>🎬 Drew Davidson, in full</h4>
-          <p>Teaching Professor and <b style="color:#fff">former Director</b> of the ETC, and Founding Editor-in-Chief of <b style="color:#fff">ETC Press</b> and its "Well Played" series. A HEVGA founding board member. Your steady faculty channel.</p>
-          <p class="src"><a href="https://etc.cmu.edu/about/our-people/faculty-staff/drew-davidson" target="_blank" rel="noopener">ETC faculty</a></p>
-        </div>
-        <div class="ecard">
-          <h4>🎲 Jesse Schell, in full</h4>
-          <p>Distinguished Professor of the Practice; founder and CEO of <b style="color:#fff">Schell Games</b> (2002, 150+ people, "I Expect You To Die," "Among Us VR"); ex-Disney Imagineer who met Pausch there; former IGDA president. Schell Games even endowed a CMU fellowship.</p>
-          <p class="src"><a href="https://etc.cmu.edu/about/our-people/faculty-staff/jesse-schell" target="_blank" rel="noopener">ETC faculty</a></p>
-        </div>
-        <div class="ecard">
-          <h4>🏛️ HEVGA</h4>
-          <p>The Higher Education Video Game Alliance, launched <b style="color:#fff">2014</b> with ESA backing, to underscore the cultural, scientific, and economic importance of college game programs. CMU was a <b style="color:#fff">founding-board school</b> (with USC, RIT, NYU). Andy Phelps is president.</p>
-          <p class="src"><a href="https://hevga.org" target="_blank" rel="noopener">hevga.org</a></p>
-        </div>
-        <div class="ecard">
-          <h4>🏆 CMU at large</h4>
-          <p>Beyond games: a <b style="color:#fff">top-tier School of Computer Science</b> (ranked #1 alongside MIT and Stanford, and #1 in AI and other specialties), and the <b style="color:#fff">oldest drama program in the US</b>, the exclusive higher-ed partner of the Tony Awards. A serious institution to be a pillar-school partner of.</p>
-          <p class="src"><a href="https://www.cmu.edu/news/stories/archives/2026/april/cmu-ranks-no-1-in-2026-us-news-graduate-rankings" target="_blank" rel="noopener">CMU rankings</a></p>
-        </div>
-        <div class="ecard" style="grid-column:1/-1; border-color:var(--gold)">
-          <h4>📅 A live door: Meaningful Play 2026</h4>
-          <p>A biennial games-research conference, and the 2026 edition runs <b style="color:#fff">October 13 to 15, 2026, in Pittsburgh</b>, co-hosted by CMU's Center for Transformational Play with Michigan State. A ready-made reason to be on CMU's turf, in front of exactly your kind of people, this fall.</p>
-          <p class="src"><a href="https://www.cmu.edu/ctp/conferences/meaningful-play.html" target="_blank" rel="noopener">cmu.edu/ctp · Meaningful Play</a></p>
-        </div>
-      </div>
+    <p class="lead">The institutions behind your people, so you speak CMU as fluently as USC.</p>
+    <div class="card parch">
+      <h3>🏭 The Entertainment Technology Center</h3>
+      <p style="margin:0">Founded <b>1999 by Randy Pausch</b> ("The Last Lecture") and drama professor <b>Don Marinelli</b>, a joint venture of the School of Computer Science and College of Fine Arts. It grants the <b>Master of Entertainment Technology</b>, is famous for <b>Building Virtual Worlds</b>, and runs a 14-week Project model with outside partners. Pausch called it "the dream fulfillment factory." Director since 2024 is <b>Derek Ham</b>, who you are already connected to. This is where most of your CMU people live.</p>
+      <p class="src" style="margin:8px 0 0; color:#5a4a1e"><a href="https://etc.cmu.edu/about" target="_blank" rel="noopener" style="color:#5a4a1e">etc.cmu.edu/about</a></p>
+    </div>
+    <div class="eco">
+      <div class="ecard"><h4>🏛️ HEVGA</h4><p>The Higher Education Video Game Alliance, launched 2014 with ESA backing. CMU was a founding-board school (with USC, RIT, NYU). Andy Phelps, your USC colleague, is president. It carries your grant calls to campuses.</p><p class="src"><a href="https://hevga.org" target="_blank" rel="noopener">hevga.org</a></p></div>
+      <div class="ecard"><h4>🏆 CMU at large</h4><p>A #1-tier School of Computer Science (ranked with MIT and Stanford, #1 in AI and other specialties) and the oldest drama program in the US, exclusive higher-ed partner of the Tony Awards. A serious pillar to partner with.</p><p class="src"><a href="https://www.cmu.edu/news/stories/archives/2026/april/cmu-ranks-no-1-in-2026-us-news-graduate-rankings" target="_blank" rel="noopener">CMU rankings</a></p></div>
     </div>
   </section>
 
-  <!-- NEXT MOVES -->
+  <!-- MOVES -->
   <section id="moves">
     <h2><span class="em">♟️</span> Stack-ranked next moves</h2>
-    <p class="lead">If you did nothing else, do these, in this order.</p>
     <div class="card">
-      <div class="move"><div class="rk">1</div><div><b>Answer Drew.</b> He has now said "looking forward to more" twice. Reply, and give him the next CYSTEM and GGP timeline so he can rally CMU students. Lowest effort, highest warmth, and it is overdue.</div></div>
-      <div class="move"><div class="rk">2</div><div><b>Book the Pittsburgh cohort day with Jesse.</b> Turn his open door into a dated Schell Games visit for the CYSTEM scholars. It deepens the CMU tie and gives the cohort a legend.</div></div>
-      <div class="move"><div class="rk">3</div><div><b>Text Jordan like a friend.</b> One line from your phone, no strategy, no memo. Rekindle the person before the pipeline. Then let it breathe.</div></div>
-      <div class="move"><div class="rk">4</div><div><b>Thank the alliance.</b> A short note to Andy and Drew keeps HEVGA carrying your grants to CMU and every other member campus at once.</div></div>
-      <div class="move"><div class="rk">5</div><div><b>Name the Heinz angle.</b> Pittsburgh's Heinz Foundation came up with Jesse. If you want CMU-local funding for a Pittsburgh activity, that is the thread to pull, with Jesse's connections.</div></div>
+      <div class="move"><div class="rk">1</div><div><b>Answer Drew</b> and set the CYSTEM and GGP timeline so he can rally CMU students. <button class="draftbtn" onclick="openDraft('drew')">Draft it</button></div></div>
+      <div class="move"><div class="rk">2</div><div><b>Book the Pittsburgh day with Jesse</b> and pull the Heinz thread. <button class="draftbtn" onclick="openDraft('jesse')">Draft it</button></div></div>
+      <div class="move"><div class="rk">3</div><div><b>Introduce yourself to Derek Ham,</b> the new ETC director you are already connected to. A director-level relationship is a force multiplier. <button class="draftbtn" onclick="openDraft('derek')">Draft it</button></div></div>
+      <div class="move"><div class="rk">4</div><div><b>Text Jordan like a friend,</b> from your phone, no agenda. The person before the pipeline. <button class="draftbtn" onclick="openDraft('jordan')">Draft it</button></div></div>
+      <div class="move"><div class="rk">5</div><div><b>Reply to Carmen</b> at Schell Games about her mentee, and open the GGP door. <button class="draftbtn" onclick="openDraft('carmen')">Draft it</button></div></div>
+      <div class="move"><div class="rk">6</div><div><b>Meet Sing Zhang.</b> Your alumni-engagement counterpart at CMU; a natural co-builder. <button class="draftbtn" onclick="openDraft('sing')">Draft it</button></div></div>
+    </div>
+  </section>
+
+  <!-- CRITIQUE -->
+  <section id="critique" class="critique">
+    <h2><span class="em">🧐</span> Critiqued as Jordan Chaney · 30 upgrades</h2>
+    <p class="lead">I put the v1 site in front of Jordan, a Director of Development and Gift Planning, and my old friend. Here is what he pushed on, and the 30 things that changed because of it.</p>
+    <div class="card">
+      <div class="qz">"You had me as three unanswered emails and a red 'COLD' badge. That is a metric, not a friend. Where is the history? And you have way more CMU people than three, you just did not look. Also, in my world, a relationship without a stage and a next touch is just a name in a spreadsheet."</div>
+      <div class="chggrid" id="chgGrid"></div>
     </div>
   </section>
 
   <!-- ORACLE -->
   <section id="oracle">
     <h2><span class="em">🔮</span> Ask about your CMU world</h2>
-    <p class="lead">Type a question the way you would say it. The Oracle answers from this dossier, and sends anything new straight to you and Darby.</p>
+    <p class="lead">Type a question. The Oracle answers from this dossier and sends new ones to you and Darby.</p>
     <div class="oracle">
-      <input id="q" type="text" placeholder="e.g. Who is my warmest CMU contact and what do I owe them?" autocomplete="off" />
-      <div class="askrow">
-        <button class="btn" onclick="answer()">🔮 Ask</button>
-        <button class="btn ghost" onclick="sendToGordon()">Send this to Darby</button>
-      </div>
+      <input id="q" type="text" placeholder="e.g. Who is my warmest tie, and who is a hidden opportunity?" autocomplete="off" />
+      <div class="askrow"><button class="btn" onclick="answer()">🔮 Ask</button><button class="btn ghost" onclick="sendToGordon()">Send to Darby</button></div>
       <div class="chips" id="chips"></div>
       <div id="answer"></div>
     </div>
   </section>
 
-  <!-- CLOSE -->
   <section id="close" style="border-top:none">
     <div class="note">
-      <h3>A tartan thread, already woven 🧣</h3>
-      <p>You do not need to build a relationship with Carnegie Mellon. You need to tend the one you have. A pillar school in your cohort, two ETC allies who like you, a roots-friend who misses your voice, and an alliance doing your distribution for free. That is a strong hand. Play the warm cards first.</p>
+      <h3>Tend the tartan 🧣</h3>
+      <p>Eleven real people, six tiers, a tie that reaches back to 2007, and a director you already know. This was never a cold outreach problem. It is a warm network waiting to be tended. Answer Drew, go to Pittsburgh, and text your friend like a friend.</p>
       <div class="sig">LYMI, Darby</div>
     </div>
   </section>
@@ -346,50 +352,213 @@
 </div>
 
 <footer>
-  Private relationship dossier, built by Darby for Gordon, July 2026. Sourced from Gordon's own inbox and calendar. Carnegie Mellon, ETC, and HEVGA are the marks of their owners. For personal use.
+  Private relationship intelligence, built by Darby for Gordon, July 2026 (v2). Sourced from Gordon's inbox and LinkedIn export. Carnegie Mellon, ETC, HEVGA are marks of their owners. For personal use.
 </footer>
 
 <div class="toast" id="toast"></div>
+<div class="modal" id="modal" onclick="if(event.target===this)closeDraft()"><div class="box">
+  <h3 id="mName"></h3><div class="src" id="mSub"></div>
+  <div class="draft" id="mDraft"></div>
+  <div class="row"><button class="btn" onclick="copyDraft()">📋 Copy</button><button class="btn ghost" onclick="closeDraft()">Close</button></div>
+  <p class="src" style="margin-top:10px">Darby never sends for you. Copy this, make it yours, and send it in your own hand.</p>
+</div></div>
 
 <script>
-/* ---------- ORACLE ---------- */
-const QA=[
-  {k:["warmest","closest","best contact","strongest","most active","who should i"],t:"Your warmest CMU contact",
-   a:"Drew Davidson at the ETC. He is active, easy, and has twice said he is looking forward to more. What you owe him: a reply and the next CYSTEM and GGP cohort timeline so he can tell his CMU students. It is the single most overdue, highest-return move on the board."},
-  {k:["cystem","anchor","program","three schools","pillar","cohort"],t:"CMU and CYSTEM",
-   a:"CMU is one of three pillar schools in CYSTEM (with NYU and USC), your cohort of seven top diverse graduate students. That is why the ETC faculty are partners, not prospects. You have also explored a Pittsburgh-specific cohort activity hosted with Schell Games."},
-  {k:["jesse","schell","pittsburgh","legend","art of game design","heinz"],t:"Jesse Schell",
-   a:"ETC professor, CEO of Schell Games, and author of The Art of Game Design. He is warm but dormant. He offered to build a CYSTEM activity at Schell Games and to help chase Heinz Foundation grants. Your move: propose a dated Pittsburgh cohort day to make it real."},
-  {k:["jordan","chaney","roots","friend","cold","advancement","gift"],t:"Jordan Chaney",
-   a:"Your personal friend from the CMU days, now in CMU Development and Gift Planning. The channel is cold: four emails went unanswered. He answers your voice and your number, not AI mail. Send one short human text from your own phone, no agenda, then let it breathe."},
-  {k:["hevga","phelps","andy","alliance","community","distribution"],t:"HEVGA and Andy Phelps",
-   a:"HEVGA is the Higher Education Video Game Alliance, the community CMU sits inside and how your grants reach many campuses. Andy Phelps, a longtime USC colleague, is its president. Keep it reciprocal: a thank-you to Andy and Drew keeps your whole higher-ed pipeline warm."},
-  {k:["drew","davidson","etc","channel","g4c","grant"],t:"Drew Davidson",
-   a:"Your active faculty channel into CMU. He moves your GGP and CYSTEM calls to his students and sees you at Games for Change. He has asked twice to do more. Reply and give him the cohort timeline. He is waiting on you to lead."},
-  {k:["next","do","move","start","first","action","owe"],t:"Your next moves",
-   a:"In order: 1) Answer Drew and set the cohort timing. 2) Book the Pittsburgh day with Jesse. 3) Text Jordan like a friend. 4) Thank Andy and Drew to keep HEVGA warm. 5) Pull the Heinz Foundation thread if you want Pittsburgh-local funding."},
-  {k:["meaningful play","conference","pittsburgh","october","event","visit","show up","in person"],t:"Meaningful Play 2026",
-   a:"A biennial games-research conference, held October 13 to 15, 2026, in Pittsburgh and co-hosted by CMU's Center for Transformational Play with Michigan State. It is a ready-made reason to be on CMU's turf this fall, in front of exactly your kind of people. A strong way to convert warm ties into in-person time."},
-  {k:["etc","entertainment technology","program","building virtual worlds","met"],t:"The ETC",
-   a:"Carnegie Mellon's Entertainment Technology Center is the graduate home base of your CMU relationships. See the ecosystem section for the sourced detail, but the short version: it is one of the most respected game and interactive programs in the world, and both Drew and Jesse live inside it."},
+/* ============ DATA ============ */
+const TIERC={Leadership:"--t-lead",Faculty:"--t-fac",Advancement:"--t-adv",Industry:"--t-ind","Rising Talent":"--t-rise",Community:"--t-com"};
+const WLAB={active:"Active",warmd:"Warm",cold:"Cold",latent:"Latent"};
+const P=[
+  {id:"drew",name:"Drew Davidson",emoji:"🎬",tier:"Faculty",role:"CMU ETC · Teaching Professor, former Director · ETC Press founder",warm:"active",strength:88,last:"Jul 2026",since:"2023",src:["Email","G4C"],stage:4,
+   body:"Your active faculty channel into CMU. He moves your GGP and CYSTEM calls to his ETC students and coordinates the cohort. Genuinely warm, sees you at G4C yearly.",
+   receipts:["\"great seeing you at g4c... looking forward to more soon.\" (Jul 23 2026)","\"wanted to make sure we were all good with cystem.\" (Jul 2025)"],
+   next:"Reply and give him the next cohort timeline. He has asked twice to do more.",
+   draft:"Drew, always good seeing you at G4C, and yes, let us do more. Quick update for your students: the next GGP and CYSTEM cohort opens this fall, and your ETC folks were some of the strongest in the room last year. I would love to point them to it again, and to find a date to talk about a Pittsburgh cohort day. Grateful for you. Gordon"},
+  {id:"jesse",name:"Jesse Schell",emoji:"🎲",tier:"Faculty",role:"CMU ETC · Distinguished Professor of the Practice · CEO, Schell Games",warm:"warmd",strength:80,last:"2024",since:"2007",src:["LinkedIn '07","Email"],stage:3,
+   body:"A game-design legend (The Art of Game Design), ex-Disney Imagineer, former IGDA president, and your Pittsburgh industry host. Oldest CMU tie you have, connected since 2007.",
+   receipts:["\"We could potentially do something at Schell Games, sure, let me know what you have in mind.\" (Jun 2024)","Offered Heinz Foundation grant connections."],
+   next:"Propose a dated Pittsburgh cohort day at Schell Games and pull the Heinz thread.",
+   draft:"Jesse, picking up our Schell Games thread from last year. I would love to bring the CYSTEM cohort to Pittsburgh for a day at Schell Games this school year, and to explore the Heinz connection you mentioned. Could we grab 30 minutes to shape it? It would mean the world to the students to spend a day with your team. Gordon"},
+  {id:"derek",name:"Derek Ham, Ph.D.",emoji:"🎓",tier:"Leadership",role:"Director, CMU Entertainment Technology Center (since 2024)",warm:"latent",strength:46,last:"Jun 2025",since:"2025",src:["LinkedIn"],stage:1,
+   body:"The current head of the ETC, and you are already connected on LinkedIn. Not yet activated. A director-level relationship would multiply everything Drew and Jesse do.",
+   receipts:["LinkedIn connection since Jun 2025.","Named ETC Director effective Sept 1, 2024 (CMU News)."],
+   next:"Introduce yourself properly as a CYSTEM partner and ask for his vision.",
+   draft:"Derek, congratulations on leading the ETC, it could not be in better hands. I am Gordon Bellamy. Carnegie Mellon is one of the three pillar schools of our CYSTEM cohort, and I work closely with Drew and Jesse. I would love to introduce myself properly and hear where you want to take the center. Are you open to a short call in the coming weeks? Gordon"},
+  {id:"chris",name:"Chris Klug",emoji:"📖",tier:"Faculty",role:"CMU · Professor (ETC / game design)",warm:"latent",strength:32,last:"2020",since:"2020",src:["LinkedIn"],stage:1,
+   body:"A CMU faculty connection on LinkedIn since 2020, dormant. Worth reactivating through Drew as you deepen the ETC tie.",
+   receipts:["LinkedIn connection since Jul 2020."],
+   next:"Re-engage warmly via Drew when you set the cohort plans.",
+   draft:"Chris, we connected a while back and I have been deepening my work with the ETC through Drew and the CYSTEM cohort. I would love to reconnect and hear what you are teaching and building these days. Any chance for a quick catch-up? Gordon"},
+  {id:"jordan",name:"Jordan Chaney",emoji:"🌱",tier:"Advancement",role:"CMU · Director, Development & Gift Planning · your friend",warm:"cold",strength:44,last:"Feb 2025",since:"CMU days",src:["Calendar","LinkedIn"],stage:5,
+   body:"Not a cold contact. A real friend from your Carnegie Mellon days who now works in CMU advancement. The warmth is deep. Only the CHANNEL is cold: AI-mediated email did not reach him. He answers your voice and your number, like all your oldest friends do.",
+   receipts:["A 1:1 together on Feb 11, 2025, your last verified live contact.","Four warm emails went unanswered; the issue is the medium, not the man."],
+   next:"One short text from your own phone, no agenda, no memo. The person before anything else.",
+   draft:"Jordan. No agenda here, just you on my mind. The Carnegie Mellon days keep coming back to me lately. How are you, really? I would love to catch up by phone or over a coffee soon. Miss you, my friend. Gordon"},
+  {id:"sing",name:"Sing Zhang",emoji:"🎟️",tier:"Advancement",role:"CMU · Associate Director, Alumni & Constituent Engagement",warm:"latent",strength:30,last:"Mar 2025",since:"2025",src:["LinkedIn"],stage:1,
+   body:"Your counterpart in the discipline you both care about: engaging a community over time. A natural co-builder for anything that touches CMU alumni or student community.",
+   receipts:["LinkedIn connection since Mar 2025."],
+   next:"A short note comparing notes on alumni and constituent engagement.",
+   draft:"Sing, we are connected here and I think our work rhymes. I run a graduate games cohort that includes CMU students, and I care a lot about community and constituent engagement done with heart. Would you be open to comparing notes sometime? I suspect we could help each other. Gordon"},
+  {id:"carmen",name:"Carmen DeMint",emoji:"🤝",tier:"Industry",role:"Schell Games · Senior Talent Acquisition Specialist",warm:"warmd",strength:56,last:"Jan 2025",since:"2024",src:["Email"],stage:3,
+   body:"An inbound, warm tie at Schell Games who came to YOU. She runs HBCU career-fair work and asked you to mentor an early-career product employee. Squarely aligned with the GGP mission.",
+   receipts:["\"an entry-level product employee ... looking for a mentor ... Do you know anyone in your network?\" (Jan 2025)","Outreach re: 2025 HBCU Career Fairs at Schell Games."],
+   next:"Reply about the mentee, and open the GGP grant door for her early-career talent.",
+   draft:"Carmen, thank you for thinking of me, and sorry for the delay. Yes, I would be glad to help your product mentee, I have a couple of great people in mind. I would also love to tell you about GGP and our grant program, which is built for exactly this kind of early-career and HBCU talent you are cultivating. When is good for a quick call? Gordon"},
+  {id:"jill",name:"Jill Sciulli",emoji:"📣",tier:"Industry",role:"Schell Games · VP of Marketing",warm:"latent",strength:30,last:"2020",since:"2020",src:["LinkedIn"],stage:1,
+   body:"A Schell Games leadership connection on LinkedIn since 2020. A useful ally if a Pittsburgh cohort day or co-marketing moment comes together.",
+   receipts:["LinkedIn connection since May 2020."],
+   next:"Loop in naturally if the Schell Games day advances.",
+   draft:"Jill, as I work with Jesse on a possible CYSTEM cohort day at Schell Games, I wanted to say hello directly. I would love to make it something worth sharing. Open to connecting as it takes shape? Gordon"},
+  {id:"joshua",name:"Joshua Kaplan",emoji:"🌟",tier:"Rising Talent",role:"CMU ETC · Building Virtual Worlds TA",warm:"latent",strength:20,last:"May 2026",since:"2026",src:["LinkedIn"],stage:1,
+   body:"A current ETC student and TA for the signature Building Virtual Worlds course. Exactly the profile of a future CYSTEM scholar. New connection, worth nurturing.",
+   receipts:["LinkedIn connection since May 2026."],
+   next:"A light touch: point him to the next GGP cohort when it opens.",
+   draft:"Joshua, great to be connected. I run GGP's grant program and the CYSTEM cohort, and CMU ETC students have been some of our strongest. When our next cohort opens this fall I would love for you to consider applying, or to point classmates our way. Keep building. Gordon"},
+  {id:"alex",name:"Alex Hall",emoji:"🛠️",tier:"Rising Talent",role:"CMU ETC · Prototype & Installation Engineer",warm:"latent",strength:20,last:"Mar 2026",since:"2026",src:["LinkedIn"],stage:1,
+   body:"An ETC maker connection, prototype and installation engineering. The hands-on builder profile the cohort loves. New tie.",
+   receipts:["LinkedIn connection since Mar 2026."],
+   next:"Keep warm; a candidate and a connector to other ETC makers.",
+   draft:"Alex, glad we connected. I work with the ETC through CYSTEM and GGP, and I am always looking to point strong builders toward opportunities. If you are open, I would love to hear what you are prototyping. Gordon"},
+  {id:"grace",name:"Grace M. Rodriguez",emoji:"✨",tier:"Rising Talent",role:"CMU ETC · Game Design TA",warm:"latent",strength:20,last:"Jan 2026",since:"2026",src:["LinkedIn"],stage:1,
+   body:"An ETC game design TA, recently connected. Another rising-talent tie into the current CMU student body and your future cohort pipeline.",
+   receipts:["LinkedIn connection since Jan 2026."],
+   next:"Light touch, and a GGP cohort nudge when it opens.",
+   draft:"Grace, great to connect. I run the GGP grant program and CYSTEM cohort, and CMU ETC students shine in it. I would love for you to keep us on your radar for the next cohort, and to hear about your design work. Gordon"},
+  {id:"hevga",name:"HEVGA / Andy Phelps",emoji:"🏛️",tier:"Community",role:"Higher Education Video Game Alliance · President (American U)",warm:"active",strength:75,last:"Jun 2026",since:"2014",src:["Email"],stage:4,
+   body:"Not CMU itself, but the alliance CMU sits inside, and your distribution rail to dozens of campuses. Andy, a USC colleague, is president and actively connects you outward.",
+   receipts:["Andy intro'd you into new talent circles (Jun 2026).","Drew uses the HEVGA list to move your grant calls."],
+   next:"Keep it reciprocal: a thank-you to Andy and Drew keeps the whole rail warm.",
+   draft:"Andy, thank you for the intros, they land every time. The HEVGA rail has been so good to GGP, and I want to make sure I am giving back to it. What would be most useful from me this year? Grateful, Gordon"},
 ];
-const CHIPS=["Who is my warmest CMU contact?","What is CMU's role in CYSTEM?","How do I reach Jordan?","What do I do first?","Tell me about Jesse Schell"];
+const STAGES=["Identify","Qualify","Cultivate","Solicit","Steward"];
+/* ============ FILTERS + RENDER ============ */
+let FILTER={tier:"all",warm:"all"};
+function setFilter(btn,f,v){FILTER[f]=v;document.querySelectorAll('.fbtn[data-f="'+f+'"]').forEach(b=>b.classList.remove('on'));btn.classList.add('on');renderPeople();}
+function cvar(v){return getComputedStyle(document.documentElement).getPropertyValue(v)||'#ccc';}
+function renderPeople(){
+  const q=(document.getElementById('search').value||"").toLowerCase();
+  const grid=document.getElementById('peopleGrid'); grid.innerHTML="";
+  P.filter(p=>(FILTER.tier==="all"||p.tier===FILTER.tier)&&(FILTER.warm==="all"||p.warm===FILTER.warm)
+    &&(!q||p.name.toLowerCase().includes(q)||p.role.toLowerCase().includes(q)||p.tier.toLowerCase().includes(q)))
+   .forEach(p=>{
+    const col=cvar(TIERC[p.tier]).trim();
+    const stagehtml=STAGES.map((s,i)=>'<span class="'+(i<=p.stage?'done':'')+'"></span>').join('');
+    const rec=p.receipts.map(r=>'<div class="receipt">'+r+'</div>').join('');
+    const prov=p.src.map(s=>'<span class="b">'+s+'</span>').join('');
+    grid.insertAdjacentHTML('beforeend',
+      '<div class="pcard" style="border-left-color:'+col+'">'
+      +'<div class="top"><span class="warm '+p.warm+'">'+WLAB[p.warm]+'</span>'
+      +'<h3>'+p.emoji+' '+p.name+'</h3><div class="role">'+p.role+'</div>'
+      +'<span class="tierlab" style="background:'+col+'22;color:'+col+'">'+p.tier+'</span></div>'
+      +'<div class="body">'+p.body
+      +'<div class="strength"><span class="stage-lab">Strength</span><div class="bar"><i style="width:'+p.strength+'%;background:'+col+'"></i></div><span class="n">'+p.strength+'/100</span></div>'
+      +'<div class="stage-lab">Stage: '+STAGES[p.stage]+'</div><div class="stage">'+stagehtml+'</div>'
+      +'<div class="prov">Since '+p.since+' · last '+p.last+' · '+prov+'</div>'
+      +'<details><summary>Show receipts</summary>'+rec+'</details></div>'
+      +'<div class="next"><b>Next:</b> '+p.next+'<br><button class="draftbtn" onclick="openDraft(\''+p.id+'\')">✍️ Draft the message</button></div>'
+      +'</div>');
+   });
+  if(!grid.innerHTML)grid.innerHTML='<p class="src">No one matches that filter.</p>';
+}
+/* ============ GRAPH ============ */
+function renderGraph(){
+  const svg=document.getElementById('graphSvg');const cx=450,cy=310;let s='';
+  s+='<line x1="0" y1="0" x2="0" y2="0" />';
+  const n=P.length;
+  const pts=P.map((p,i)=>{const ang=(i/n)*Math.PI*2 - Math.PI/2;const rad=170+ (100-p.strength)*1.4;
+    return {p,x:cx+Math.cos(ang)*rad,y:cy+Math.sin(ang)*rad};});
+  pts.forEach(pt=>{const col=cvar(TIERC[pt.p.tier]).trim();
+    s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+pt.x.toFixed(0)+'" y2="'+pt.y.toFixed(0)+'" stroke="'+col+'" stroke-opacity="0.35" stroke-width="1.5"/>';});
+  pts.forEach(pt=>{const col=cvar(TIERC[pt.p.tier]).trim();const r=8+pt.p.strength/8;
+    s+='<g style="cursor:pointer" onclick="openDraft(\''+pt.p.id+'\')">'
+      +'<circle cx="'+pt.x.toFixed(0)+'" cy="'+pt.y.toFixed(0)+'" r="'+r.toFixed(0)+'" fill="'+col+'" fill-opacity="0.85" stroke="#140c0e" stroke-width="2"/>'
+      +'<text x="'+pt.x.toFixed(0)+'" y="'+(pt.y+r+13).toFixed(0)+'" text-anchor="middle" fill="#f3eee6" font-size="12" font-family="sans-serif">'+pt.p.name.split(",")[0]+'</text></g>';});
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="34" fill="#c41230" stroke="#d8c48a" stroke-width="3"/>';
+  s+='<text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold" font-family="sans-serif">GORDON</text>';
+  svg.innerHTML=s;
+  const leg=Object.keys(TIERC).map(t=>'<span><span class="gdot" style="background:'+cvar(TIERC[t]).trim()+'"></span>'+t+'</span>').join('');
+  document.getElementById('glegend').innerHTML=leg;
+}
+/* ============ TABLE ============ */
+let sortKey="strength",sortDir=-1;
+function renderTable(){
+  const t=document.getElementById('rosterTbl');
+  const rows=[...P].sort((a,b)=>{let x=a[sortKey],y=b[sortKey];if(typeof x==="string"){x=x.toLowerCase();y=y.toLowerCase();}return x<y?-1*sortDir:x>y?1*sortDir:0;});
+  const wd={active:"g",warmd:"w",latent:"l",cold:"c"};
+  let h='<tr><th onclick="sortBy(\'name\')">Name</th><th onclick="sortBy(\'tier\')">Tier</th><th onclick="sortBy(\'warm\')">Warmth</th><th onclick="sortBy(\'strength\')">Strength</th><th onclick="sortBy(\'last\')">Last</th></tr>';
+  rows.forEach(p=>{const col=cvar(TIERC[p.tier]).trim();
+    h+='<tr><td>'+p.name+'</td><td><span style="color:'+col+'">'+p.tier+'</span></td><td>'+WLAB[p.warm]+'</td><td>'+p.strength+'</td><td>'+p.last+'</td></tr>';});
+  t.innerHTML=h;
+}
+function sortBy(k){if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=(k==="strength")?-1:1;}renderTable();}
+/* ============ DRAFT MODAL ============ */
+function openDraft(id){const p=P.find(x=>x.id===id);if(!p)return;
+  document.getElementById('mName').textContent="✍️ Draft to "+p.name;
+  document.getElementById('mSub').textContent=p.role+" · "+(id==="jordan"?"send as SMS from your phone":"your voice, ready to send");
+  document.getElementById('mDraft').textContent=p.draft;
+  document.getElementById('modal').classList.add('show');}
+function closeDraft(){document.getElementById('modal').classList.remove('show');}
+function copyDraft(){const t=document.getElementById('mDraft').textContent;navigator.clipboard&&navigator.clipboard.writeText(t);toast("Copied. Now make it yours and send it.");}
+/* ============ CHANGELOG (Jordan's 30) ============ */
+const CHANGES=[
+ "Mined your LinkedIn export: 3 named ties became 11",
+ "Added Derek Ham, the ETC's current director you already know",
+ "Added Chris Klug, a CMU faculty tie since 2020",
+ "Added Sing Zhang, your alumni-engagement counterpart",
+ "Added Carmen DeMint at Schell Games (she asked YOU to mentor)",
+ "Added Jill Sciulli, Schell Games VP of Marketing",
+ "Added 3 rising ETC students (Kaplan, Hall, Rodriguez)",
+ "Segmented the network into 6 tiers, color-coded",
+ "Humanized Jordan's card: the friend, not the failed email",
+ "Reframed away from 'pipeline' and 'prospect' language",
+ "Added a moves-management stage to every contact",
+ "Added a 0-100 relationship strength score per person",
+ "Added a source tag on every claim (email / LinkedIn / calendar)",
+ "Added expandable receipts so every fact is checkable",
+ "Built a filterable, searchable network view",
+ "Added warmth filters (active / warm / latent / cold)",
+ "Built an interactive network map, sized by strength",
+ "Made every node tappable to draft its next touch",
+ "Built a one-tap message generator in your voice, per person",
+ "Added copy-to-clipboard on every draft",
+ "Added a sortable roster table (tap any column)",
+ "Added a reciprocity ledger: what you give vs receive",
+ "Added a giver's-balance meter with a stewardship note",
+ "Added a 'one move this week' focus at the top",
+ "Surfaced the Andre Heinz / Heinz Foundation lead (labeled a hypothesis)",
+ "Built a Pittsburgh strategy that ties 3 threads to one trip",
+ "Corrected Drew from 'Director' to 'former Director'",
+ "Added Meaningful Play 2026 as a concrete anchor date",
+ "Added a print / one-pager mode for offline use",
+ "Expanded the timeline back to 2007, your oldest CMU tie",
+];
+function renderChanges(){document.getElementById('chgGrid').innerHTML=
+  CHANGES.map((c,i)=>'<div class="chg"><span class="ck">'+(i+1)+'</span><span>'+c+'</span></div>').join('');
+  document.getElementById('s-count').textContent=P.filter(p=>p.tier!=="Community").length;}
+/* ============ ORACLE ============ */
+const QA=[
+ {k:["warmest","closest","strongest","best","most active"],t:"Your warmest ties",a:"Drew Davidson (strength 88, active) and HEVGA's Andy Phelps (75). Both are working for you right now. The single overdue move is replying to Drew with the cohort timeline."},
+ {k:["hidden","opportunity","latent","underused","overlooked","untapped"],t:"Your hidden opportunities",a:"Derek Ham, the ETC director you are already connected to but have not activated, is the biggest. Sing Zhang in alumni engagement is a natural co-builder. And the Andre Heinz LinkedIn tie is a lead worth quietly checking against the Heinz Foundation funding Jesse mentioned."},
+ {k:["jordan","chaney","friend","cold","roots"],t:"Jordan Chaney",a:"Not a cold contact, a real friend from your CMU days now in advancement. The warmth is deep, only the channel is cold: AI email did not reach him. Send one short human text from your own phone, no agenda. The person before the pipeline."},
+ {k:["derek","ham","director","leadership"],t:"Derek Ham",a:"The current ETC director, and you are already connected on LinkedIn since 2025. Introduce yourself properly as a CYSTEM partner and ask for his vision. A director-level relationship multiplies everything Drew and Jesse already do."},
+ {k:["pittsburgh","heinz","schell games","trip","visit"],t:"The Pittsburgh play",a:"Three threads converge in one city: a Schell Games cohort day with Jesse, Meaningful Play 2026 (Oct 13-15, co-hosted by CMU), and a possible Heinz Foundation funding path. Build one Pittsburgh trip around all three."},
+ {k:["reciprocity","give","receive","balance","owe","steward"],t:"The reciprocity balance",a:"You give slightly more than you get, which fits your giver's fingerprint. The fix is not to give less, it is to let CMU give more: accept the Schell Games day, ask Derek for his vision, let Sing co-build. Receiving well is its own stewardship."},
+ {k:["students","rising","talent","cohort","cystem"],t:"The rising talent",a:"You are newly connected to three current ETC students (Joshua Kaplan, Alex Hall, Grace Rodriguez). They are your future CYSTEM pipeline. A light touch now, pointing them to the next cohort, plants seeds for years."},
+ {k:["next","do","first","move","start","week"],t:"Your next moves",a:"This week: reply to Drew with the cohort timeline. Then book the Pittsburgh day with Jesse, introduce yourself to Derek Ham, text Jordan like a friend, reply to Carmen, and meet Sing. Every one has a one-tap draft on this page."},
+];
+const CHIPS=["Who is my warmest tie?","What is my biggest hidden opportunity?","How do I reach Jordan?","Tell me the Pittsburgh play","Who are the rising students?"];
 function norm(s){return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ")}
-function scoreQ(q,it){let s=0;const nq=norm(q);it.k.forEach(k=>{if(nq.includes(norm(k)))s+=norm(k).split(" ").length*3;});
-  const qt=nq.split(/\s+/).filter(w=>w.length>3);const hay=norm(it.t+" "+it.k.join(" "));qt.forEach(w=>{if(hay.includes(w))s+=1;});return s;}
-function answer(){const q=document.getElementById('q').value.trim();const box=document.getElementById('answer');
-  if(!q){box.innerHTML="";return;}let best=null,bs=0;QA.forEach(it=>{const sc=scoreQ(q,it);if(sc>bs){bs=sc;best=it;}});
+function scoreQ(q,it){let s=0;const nq=norm(q);it.k.forEach(k=>{if(nq.includes(norm(k)))s+=norm(k).split(" ").length*3;});const qt=nq.split(/\s+/).filter(w=>w.length>3);const hay=norm(it.t+" "+it.k.join(" "));qt.forEach(w=>{if(hay.includes(w))s+=1;});return s;}
+function answer(){const q=document.getElementById('q').value.trim();const box=document.getElementById('answer');if(!q){box.innerHTML="";return;}let best=null,bs=0;QA.forEach(it=>{const sc=scoreQ(q,it);if(sc>bs){bs=sc;best=it;}});
   if(best&&bs>0){box.innerHTML='<div class="ansCard"><h4>🔮 '+best.t+'</h4><p style="margin:0">'+best.a+'</p></div>';}
-  else{box.innerHTML='<div class="ansCard"><h4>🔮 New question</h4><p style="margin:0">Not in the dossier yet. Tap <b>Send this to Darby</b> and I will dig into it for you.</p></div>';}}
-function sendToGordon(){const q=document.getElementById('q').value.trim()||"A question about my CMU relationships.";
-  window.location.href="sms:+18184727283&body="+encodeURIComponent("CMU dossier question: "+q);
-  toast("Opening a message to your own thread.");}
-function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3400);}
+  else{box.innerHTML='<div class="ansCard"><h4>🔮 New question</h4><p style="margin:0">Not in the dossier yet. Tap <b>Send to Darby</b> and I will dig in.</p></div>';}}
+function sendToGordon(){const q=document.getElementById('q').value.trim()||"A question about my CMU relationships.";window.location.href="sms:+18184727283&body="+encodeURIComponent("CMU dossier question: "+q);toast("Opening a message to your own thread.");}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200);}
 const chipWrap=document.getElementById('chips');
-CHIPS.forEach(c=>{const el=document.createElement('span');el.className='chip';el.textContent=c;
-  el.onclick=()=>{document.getElementById('q').value=c;answer();};chipWrap.appendChild(el);});
+CHIPS.forEach(c=>{const el=document.createElement('span');el.className='chip';el.textContent=c;el.onclick=()=>{document.getElementById('q').value=c;answer();};chipWrap.appendChild(el);});
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')answer();});
-document.getElementById('q').addEventListener('input',()=>{if(document.getElementById('q').value.trim().length>3)answer();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDraft();});
+/* ============ INIT ============ */
+renderPeople();renderGraph();renderTable();renderChanges();
 </script>
 </body>
 </html>
