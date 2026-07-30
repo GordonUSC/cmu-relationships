@@ -52,6 +52,27 @@
   .thisweek h3{margin:0 0 3px; color:#fff; font-size:18px}
   .thisweek p{margin:0; color:var(--soft); font-size:14.5px}
   .thisweek button{margin-left:auto}
+  /* TONIGHT · SURROUND THINK */
+  .tonight{position:relative; border-radius:22px; overflow:hidden; border:1px solid var(--t-adv); background:linear-gradient(160deg,#0f201a,#1c1214); padding:40px 22px; text-align:center; margin-top:8px}
+  #surroundCanvas{position:absolute; inset:0; width:100%; height:100%; opacity:.6; pointer-events:none}
+  .tcontent{position:relative; z-index:2}
+  .tcontent .grad{background:linear-gradient(90deg,var(--t-adv),#fff 50%,var(--gold2) 95%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent}
+  .soundtoggle{display:flex; gap:10px; align-items:center; justify-content:center; margin-top:18px; flex-wrap:wrap}
+  #soundBtn{font-size:13px; padding:8px 15px}
+  .beats{display:grid; grid-template-columns:1fr; gap:12px; margin-top:18px}
+  @media(min-width:760px){.beats{grid-template-columns:1fr 1fr}}
+  .beat{background:linear-gradient(165deg,#17211d,#241619); border:1px solid var(--line); border-left:4px solid var(--t-adv); border-radius:14px; padding:16px 18px; text-align:left; transition:transform .15s, border-color .15s; cursor:default}
+  .beat:hover{transform:translateY(-2px); border-color:var(--t-adv)}
+  .beat .num{font-size:11px; font-weight:800; color:var(--t-adv); letter-spacing:.14em; text-transform:uppercase}
+  .beat h4{margin:5px 0 6px; color:#fff; font-size:17px}
+  .beat p{margin:0; color:var(--soft); font-size:13.8px}
+  .beat.wide{border-left-color:var(--gold)}
+  @media(min-width:760px){.beat.wide{grid-column:1/-1}}
+  .storycard{background:linear-gradient(150deg,#efe6d2,#e2d4b6); color:var(--parchink); border:1px solid #cbb98c; border-radius:16px; padding:22px 24px; margin-top:16px; box-shadow:0 12px 34px rgba(0,0,0,.4)}
+  .storycard h3{margin:0 0 12px; color:#1c140d; font-size:19px}
+  .storycard p{margin:0 0 12px; font-size:14.5px; line-height:1.7}
+  .storycard p:last-child{margin-bottom:0}
+  .storycard .sg{font-weight:800; color:#8f0d22}
   /* controls */
   .controls{display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
   .controls input{flex:1; min-width:180px; background:#160d10; border:1px solid var(--line); color:#fff; border-radius:10px; padding:10px 13px; font-size:14px; font-family:inherit}
@@ -168,7 +189,7 @@
 <body>
 <div class="tartan"></div>
 <nav><div class="wrap">
-  <a href="#top">Top</a><a href="#thisweek">This Week</a><a href="#network">Network</a><a href="#graph">Map</a><a href="#table">Table</a>
+  <a href="#top">Top</a><a href="#tonight">🌱 Tonight</a><a href="#thisweek">This Week</a><a href="#network">Network</a><a href="#graph">Map</a><a href="#table">Table</a>
   <a href="#recip">Reciprocity</a><a href="#pgh">Pittsburgh</a><a href="#eco">Ecosystem</a><a href="#moves">Moves</a><a href="#critique">Jordan's 30</a><a href="#oracle">Ask</a>
   <a href="#" onclick="window.print();return false">🖨️ Print</a>
 </div></nav>
@@ -191,8 +212,41 @@
 
 <div class="wrap">
 
+  <!-- TONIGHT · SURROUND THINK -->
+  <section id="tonight" style="border-top:none; padding-top:34px">
+    <div class="tonight">
+      <canvas id="surroundCanvas"></canvas>
+      <div class="tcontent">
+        <span class="badge" style="border-color:var(--t-adv); color:var(--t-adv); background:rgba(95,191,155,.08)">Tonight · you are in the room with him</span>
+        <h1 style="font-size:clamp(24px,5.4vw,40px); margin:.35em 0 .12em; line-height:1.1">Cultivating Jordan <span class="grad">&</span> Surround&nbsp;Think</h1>
+        <p class="sub" style="margin:10px auto 0">He is delightful, he is right across from you, and the whole cold-channel problem dissolved the second you were at the same table. Four emails could not do what one shared room just did. Here is how you, specifically you, water this one tonight.</p>
+        <div class="soundtoggle">
+          <button id="soundBtn" class="fbtn" onclick="toggleSound()">🔇 Turn on the sound</button>
+          <span class="src">It surrounds you on purpose. That is the whole idea.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="beats">
+      <div class="beat"><div class="num">Beat 1 · Be the room</div><h4>Get quiet and let him talk</h4><p>You do not win people with a pitch, you win them by being the space they feel safest in. Ask him to walk you through Surround Think the way he would explain it to someone he fully trusts. Then listen like it is the most interesting thing in the world, because to him it is.</p></div>
+      <div class="beat"><div class="num">Beat 2 · Step into his role</div><h4>Learn it the way you learn everything</h4><p>You understand things by stepping into someone's shoes, so step into his. Let him be the expert at the table. Being truly heard by the person who has convened the whole industry is rarer than any intro you could ever make.</p></div>
+      <div class="beat"><div class="num">Beat 3 · Give him back his idea</div><h4>Return on Compute rewired your brain</h4><p>Tell him. It came from him, and it stuck. When Gordon Bellamy says your thought changed how he sees the world, you walk taller. That is you cultivating his success before you have spent a single favor.</p></div>
+      <div class="beat"><div class="num">Beat 4 · One door, not ten</div><h4>Let him choose where you push</h4><p>Your instinct is to hand him the whole network at once. Resist it tonight. One door he chooses beats ten you assign. Ask the question that centers where he is now: does Surround Think put a number on the return, or make it provable? His answer tells you which door.</p></div>
+      <div class="beat wide"><div class="num">Beat 5 · Then get out of the way</div><h4>Gardener, not broker</h4><p>Meet him where he is pointing, not where he has been. Tonight is about the thing he is building now, full stop. Water it, give it light, and do not try to own the plant. End the night as his friend, not his fixer. That is the version of you people remember for thirty years.</p></div>
+    </div>
+
+    <div class="storycard">
+      <h3>🌱 The story, in your own hand</h3>
+      <p>Here is the truth about how you do this, Gordon. Your oldest friends come home through your voice, and Jordan just did. That is not a failure of the emails. That is the whole strategy working exactly the way it always has for you.</p>
+      <p>So tonight, do the thing only you do. Be the safest, most curious person at the table. Let him tell you Surround Think in his own words, and let it be his room. Then hand him back Return on Compute and tell him it is still rewiring your brain, because it is, and because it was his gift to you first.</p>
+      <p>Only then, if he wants it, offer one real door. You are a giver, so the hard part is giving less tonight and better. Ask him whether Surround Think measures the return or proves it, and let that answer choose the door for you.</p>
+      <p>And leave the past where he left it. He is pointing forward. Follow his hand. Then step back and let it grow, because cultivating someone's success is gardening, not brokering.</p>
+      <p class="sg">LYMI, Darby</p>
+    </div>
+  </section>
+
   <!-- THIS WEEK -->
-  <section id="thisweek" style="border-top:none">
+  <section id="thisweek">
     <div class="thisweek">
       <div class="big">🎯</div>
       <div style="flex:1; min-width:200px">
@@ -388,11 +442,11 @@ const P=[
    receipts:["LinkedIn connection since Jul 2020."],
    next:"Re-engage warmly via Drew when you set the cohort plans.",
    draft:"Chris, we connected a while back and I have been deepening my work with the ETC through Drew and the CYSTEM cohort. I would love to reconnect and hear what you are teaching and building these days. Any chance for a quick catch-up? Gordon"},
-  {id:"jordan",name:"Jordan Chaney",emoji:"🌱",tier:"Advancement",role:"CMU · Director, Development & Gift Planning · your friend",warm:"cold",strength:44,last:"Feb 2025",since:"CMU days",src:["Calendar","LinkedIn"],stage:5,
-   body:"Not a cold contact. A real friend from your Carnegie Mellon days who now works in CMU advancement. The warmth is deep. Only the CHANNEL is cold: AI-mediated email did not reach him. He answers your voice and your number, like all your oldest friends do.",
-   receipts:["A 1:1 together on Feb 11, 2025, your last verified live contact.","Four warm emails went unanswered; the issue is the medium, not the man."],
-   next:"One short text from your own phone, no agenda, no memo. The person before anything else.",
-   draft:"Jordan. No agenda here, just you on my mind. The Carnegie Mellon days keep coming back to me lately. How are you, really? I would love to catch up by phone or over a coffee soon. Miss you, my friend. Gordon"},
+  {id:"jordan",name:"Jordan Chaney",emoji:"🌱",tier:"Advancement",role:"CMU · Director, Development & Gift Planning · Surround Think · your friend",warm:"active",strength:82,last:"Jul 29 2026 · in person",since:"CMU days",src:["In person","Calendar","LinkedIn"],stage:2,
+   body:"A real friend from your Carnegie Mellon days, now building Surround Think. You are with him in person tonight, and he is delightful. The cold channel was never the man, only the medium, and the room fixed it instantly. His focus now is Surround Think, full stop. Meet him where he is pointing.",
+   receipts:["Together in person Jul 29, 2026: he is delightful, and the warmth is back.","He gave you Return on Compute, the idea that is still rewiring how you think about AI value.","His LinkedIn now reads jordan-chaney-surroundthink. This is the identity he is building around."],
+   next:"Be his best audience tonight. Let him tell you Surround Think in his own words, reflect it back, then offer one real door he chooses.",
+   draft:"Jordan, tonight was a gift. Surround Think has been rattling around in my head since we talked, and you already rewired my brain once with Return on Compute, so I am paying close attention. Tell me the one door you most want opened and I will start pulling for you. Proud of you, my friend. Gordon"},
   {id:"sing",name:"Sing Zhang",emoji:"🎟️",tier:"Advancement",role:"CMU · Associate Director, Alumni & Constituent Engagement",warm:"latent",strength:30,last:"Mar 2025",since:"2025",src:["LinkedIn"],stage:1,
    body:"Your counterpart in the discipline you both care about: engaging a community over time. A natural co-builder for anything that touches CMU alumni or student community.",
    receipts:["LinkedIn connection since Mar 2025."],
@@ -492,8 +546,9 @@ function renderTable(){
 function sortBy(k){if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=(k==="strength")?-1:1;}renderTable();}
 /* ============ DRAFT MODAL ============ */
 function openDraft(id){const p=P.find(x=>x.id===id);if(!p)return;
+  try{chime(id==="jordan"?659.25:783.99);}catch(e){}
   document.getElementById('mName').textContent="✍️ Draft to "+p.name;
-  document.getElementById('mSub').textContent=p.role+" · "+(id==="jordan"?"send as SMS from your phone":"your voice, ready to send");
+  document.getElementById('mSub').textContent=p.role+" · "+(id==="jordan"?"your voice, ready when you are":"your voice, ready to send");
   document.getElementById('mDraft').textContent=p.draft;
   document.getElementById('modal').classList.add('show');}
 function closeDraft(){document.getElementById('modal').classList.remove('show');}
@@ -538,14 +593,14 @@ function renderChanges(){document.getElementById('chgGrid').innerHTML=
 const QA=[
  {k:["warmest","closest","strongest","best","most active"],t:"Your warmest ties",a:"Drew Davidson (strength 88, active) and HEVGA's Andy Phelps (75). Both are working for you right now. The single overdue move is replying to Drew with the cohort timeline."},
  {k:["hidden","opportunity","latent","underused","overlooked","untapped"],t:"Your hidden opportunities",a:"Derek Ham, the ETC director you are already connected to but have not activated, is the biggest. Sing Zhang in alumni engagement is a natural co-builder. And the Andre Heinz LinkedIn tie is a lead worth quietly checking against the Heinz Foundation funding Jesse mentioned."},
- {k:["jordan","chaney","friend","cold","roots"],t:"Jordan Chaney",a:"Not a cold contact, a real friend from your CMU days now in advancement. The warmth is deep, only the channel is cold: AI email did not reach him. Send one short human text from your own phone, no agenda. The person before the pipeline."},
+ {k:["jordan","chaney","friend","roots","surround","think","surroundthink","support","cultivate"],t:"Jordan Chaney & Surround Think",a:"A real friend from your CMU days, now building Surround Think, and you are with him in person tonight. The channel was never the problem, the room fixed it. Support him the way only you do: be his best audience, let him explain Surround Think in his own words, hand him back Return on Compute as his own idea, then offer one real door he chooses. Meet him where he is pointing, not where he has been. Gardener, not broker."},
  {k:["derek","ham","director","leadership"],t:"Derek Ham",a:"The current ETC director, and you are already connected on LinkedIn since 2025. Introduce yourself properly as a CYSTEM partner and ask for his vision. A director-level relationship multiplies everything Drew and Jesse already do."},
  {k:["pittsburgh","heinz","schell games","trip","visit"],t:"The Pittsburgh play",a:"Three threads converge in one city: a Schell Games cohort day with Jesse, Meaningful Play 2026 (Oct 13-15, co-hosted by CMU), and a possible Heinz Foundation funding path. Build one Pittsburgh trip around all three."},
  {k:["reciprocity","give","receive","balance","owe","steward"],t:"The reciprocity balance",a:"You give slightly more than you get, which fits your giver's fingerprint. The fix is not to give less, it is to let CMU give more: accept the Schell Games day, ask Derek for his vision, let Sing co-build. Receiving well is its own stewardship."},
  {k:["students","rising","talent","cohort","cystem"],t:"The rising talent",a:"You are newly connected to three current ETC students (Joshua Kaplan, Alex Hall, Grace Rodriguez). They are your future CYSTEM pipeline. A light touch now, pointing them to the next cohort, plants seeds for years."},
  {k:["next","do","first","move","start","week"],t:"Your next moves",a:"This week: reply to Drew with the cohort timeline. Then book the Pittsburgh day with Jesse, introduce yourself to Derek Ham, text Jordan like a friend, reply to Carmen, and meet Sing. Every one has a one-tap draft on this page."},
 ];
-const CHIPS=["Who is my warmest tie?","What is my biggest hidden opportunity?","How do I reach Jordan?","Tell me the Pittsburgh play","Who are the rising students?"];
+const CHIPS=["How do I support Surround Think tonight?","Who is my warmest tie?","What is my biggest hidden opportunity?","Tell me the Pittsburgh play","Who are the rising students?"];
 function norm(s){return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ")}
 function scoreQ(q,it){let s=0;const nq=norm(q);it.k.forEach(k=>{if(nq.includes(norm(k)))s+=norm(k).split(" ").length*3;});const qt=nq.split(/\s+/).filter(w=>w.length>3);const hay=norm(it.t+" "+it.k.join(" "));qt.forEach(w=>{if(hay.includes(w))s+=1;});return s;}
 function answer(){const q=document.getElementById('q').value.trim();const box=document.getElementById('answer');if(!q){box.innerHTML="";return;}let best=null,bs=0;QA.forEach(it=>{const sc=scoreQ(q,it);if(sc>bs){bs=sc;best=it;}});
@@ -559,6 +614,67 @@ document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')a
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDraft();});
 /* ============ INIT ============ */
 renderPeople();renderGraph();renderTable();renderChanges();
+</script>
+
+<script>
+/* ============ SURROUND VISUAL (original, generative) ============ */
+(function(){
+  const c=document.getElementById('surroundCanvas'); if(!c) return;
+  const ctx=c.getContext('2d'); let W=0,H=0,t=0;
+  function size(){const r=c.getBoundingClientRect(); const dpr=Math.min(window.devicePixelRatio||1,2);
+    c.width=r.width*dpr; c.height=r.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); W=r.width; H=r.height;}
+  size(); window.addEventListener('resize',size);
+  function loop(){
+    ctx.clearRect(0,0,W,H); const cx=W/2, cy=H/2, maxR=Math.max(W,H)*0.78;
+    for(let i=0;i<8;i++){
+      const phase=((t*0.0016)+(i/8))%1; const rad=phase*maxR; const a=(1-phase)*0.42;
+      ctx.beginPath(); ctx.arc(cx,cy,rad,0,Math.PI*2);
+      ctx.strokeStyle='rgba(95,191,155,'+a.toFixed(3)+')'; ctx.lineWidth=1.4; ctx.stroke();
+    }
+    const g=ctx.createRadialGradient(cx,cy,0,cx,cy,70);
+    g.addColorStop(0,'rgba(216,196,138,0.55)'); g.addColorStop(1,'rgba(216,196,138,0)');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(cx,cy,70,0,Math.PI*2); ctx.fill();
+    t++; requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
+/* ============ SOUND (Web Audio, synthesized, no files, off by default) ============ */
+var AC=null, ambient=null, soundOn=false;
+function ensureAC(){ if(!AC){ try{AC=new (window.AudioContext||window.webkitAudioContext)();}catch(e){return null;} } if(AC&&AC.state==='suspended')AC.resume(); return AC; }
+function toggleSound(){
+  const btn=document.getElementById('soundBtn');
+  if(!soundOn){ if(!startAmbient())return; soundOn=true; btn.textContent='🔊 Sound on · tap the cards'; btn.classList.add('on'); surroundSweep(); }
+  else{ stopAmbient(); soundOn=false; btn.textContent='🔇 Turn on the sound'; btn.classList.remove('on'); }
+}
+function startAmbient(){
+  const ac=ensureAC(); if(!ac)return false;
+  ambient={nodes:[], master:ac.createGain()};
+  ambient.master.gain.value=0.0001; ambient.master.connect(ac.destination);
+  const chord=[110,164.81,220]; // A2 · E3 · A3, a warm open fifth+octave
+  chord.forEach((f,i)=>{
+    const o=ac.createOscillator(); o.type='sine'; o.frequency.value=f;
+    const g=ac.createGain(); g.gain.value=0.32;
+    const p=ac.createStereoPanner?ac.createStereoPanner():null;
+    if(p){ o.connect(g); g.connect(p); p.connect(ambient.master);
+      const lfo=ac.createOscillator(); lfo.type='sine'; lfo.frequency.value=0.045+i*0.02;
+      const lg=ac.createGain(); lg.gain.value=0.85; lfo.connect(lg); lg.connect(p.pan); lfo.start();
+      ambient.nodes.push(lfo);
+    } else { o.connect(g); g.connect(ambient.master); }
+    o.start(); ambient.nodes.push(o);
+  });
+  ambient.master.gain.exponentialRampToValueAtTime(0.055, ac.currentTime+2.6);
+  return true;
+}
+function stopAmbient(){ if(!ambient||!AC)return; const ac=AC; ambient.master.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime+0.7);
+  const ns=ambient.nodes; setTimeout(()=>{ns.forEach(o=>{try{o.stop()}catch(e){}});},800); ambient=null; }
+function chime(freq){ if(!soundOn)return; const ac=ensureAC(); if(!ac)return;
+  const o=ac.createOscillator(); const g=ac.createGain(); o.type='sine'; o.frequency.value=freq||880;
+  o.connect(g); g.connect(ac.destination);
+  g.gain.setValueAtTime(0.0001,ac.currentTime); g.gain.exponentialRampToValueAtTime(0.11,ac.currentTime+0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001,ac.currentTime+0.9); o.start(); o.stop(ac.currentTime+0.95); }
+function surroundSweep(){ [523.25,659.25,783.99,1046.5].forEach((f,i)=>setTimeout(()=>chime(f),i*150)); }
+document.querySelectorAll('.beat').forEach(b=>b.addEventListener('mouseenter',()=>chime(880)));
 </script>
 </body>
 </html>
